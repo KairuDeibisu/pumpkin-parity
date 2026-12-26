@@ -1,0 +1,1 @@
+{"id":"parity-velocity","name":"Parity Velocity","version":"0.1.0","description":"Routes players to their Parity compare server","authors":["Toolbelts"],"dependencies":[],"main":"org.toolbelts.parity.ParityVelocity"}

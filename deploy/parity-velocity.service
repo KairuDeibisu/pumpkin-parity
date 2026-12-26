@@ -1,0 +1,16 @@
+[Unit]
+Description=Parity Velocity proxy for compare servers
+After=network-online.target parityd.service
+Wants=network-online.target
+
+[Service]
+User=parity
+Group=parity
+WorkingDirectory=/var/lib/parity/velocity
+ExecStart=/usr/bin/java -Xms256M -Xmx1G -jar /opt/parity/velocity/velocity.jar
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

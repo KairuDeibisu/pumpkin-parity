@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "parity",
+  "version": "0.1.1",
+  "name": "Parity",
+  "description": "Compare-server helpers: blocks advancements and makes every player an operator.",
+  "authors": ["Toolbelts"],
+  "license": "MIT",
+  "environment": "server",
+  "mixins": ["parity.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "26.4.1"
+  }
+}

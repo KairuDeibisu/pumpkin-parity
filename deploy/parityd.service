@@ -1,0 +1,14 @@
+[Unit]
+Description=Parity compare-server manager (loopback API)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+EnvironmentFile=/etc/parity/parity.env
+ExecStart=/usr/bin/python3 -I /opt/parity/bin/parityd.py
+Restart=on-failure
+Nice=10
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
